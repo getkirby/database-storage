@@ -195,7 +195,7 @@ abstract class DatabasePage extends Page
 		// the storage would need to read the same row twice
 		VersionCache::set(
 			$page->version(),
-			Language::ensure('default'),
+            Language::ensure($row->language()),
 			$row->toArray()
 		);
 
